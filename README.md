@@ -31,7 +31,7 @@ Coursework, reflections, topic notes, and Java graphics exercises for **Dhyan Pa
 
 ## Projects
 
-- [Java square exercise](projects/javafx-square-demo/README.md) — project overview and link to its existing source folder.
+- [Java square exercise](projects/square-exercise/README.md) — project overview and link to its existing source folder.
 
 ## Running the square exercise
 
