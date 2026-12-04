@@ -2,12 +2,16 @@
 
 ## Reflection
 
-The main lesson for me was that a graphical program needs both an application structure and drawing logic. A build tool handles repeatable compilation and dependencies, while a GUI framework gives the program a window, controls, and a drawing area. Keeping these responsibilities separate should make larger coursework easier to maintain.
+A graphical Java program needs a build setup as well as drawing code. Maven gives me a repeatable way to resolve dependencies and run build steps; the GUI toolkit supplies the window and interaction model. Treating those as separate pieces should make problems easier to track when an exercise grows.
 
-I found it useful to compare JavaFX and Swing as different ways of building a Java interface. For the early exercises, the important habit is to create a small project that runs reliably, then make one visible change at a time. That makes errors easier to trace.
+The examples also raised the question of choosing a toolkit for the task. JavaFX and Swing organize interface code differently, so I should follow the framework already used by an exercise instead of mixing patterns. Event listeners connect user actions to a response, which is what turns a drawing into an interactive program.
+
+Raster and vector images store visual information in different ways. A raster is a grid of pixels; a vector is described with shapes and paths. I want to keep that distinction in mind when thinking about how graphics are stored, scaled, and drawn.
 
 ## Revision prompts
 
-- What tasks does Maven automate in a Java project?
-- What is the purpose of the GUI application thread?
-- When would a drawing panel be preferable to placing individual UI controls?
+- What does Maven manage during a build?
+- How do JavaFX and Swing differ as GUI toolkits?
+- How does an event listener make a program interactive?
+- What information is stored by raster and vector images?
+- What should stay on a GUI application thread?
