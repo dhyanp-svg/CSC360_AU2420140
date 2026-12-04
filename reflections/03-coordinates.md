@@ -2,12 +2,15 @@
 
 ## Reflection
 
-This lecture clarified why apparently simple placement problems need a formula. To centre a square, I need the available canvas size as well as the square's side length. The x and y coordinates are each the remaining space divided by two. Using that calculation means the result adapts when the canvas changes.
+Screen coordinates use the top-left corner as the origin, and the y-value increases downward. That is different from the usual graph I picture in mathematics, so I need to be deliberate when calculating where a shape should appear.
 
-I also need to remember that screen coordinates increase downward on the y-axis. This is different from the graph layout I am used to in mathematics, and it matters when I reason about movement, alignment, and transformations.
+For a rectangle of width w and height h on a canvas W by H, its top-left corner is ((W - w) / 2, (H - h) / 2) when I want it centered. The formula makes clear why placing the top-left corner at the canvas midpoint would shift the shape down and right. It also works after a resize if I use the current canvas dimensions.
+
+Drawing an outline and filling a shape are separate operations. I should decide which one I need and keep track of the current drawing color, rather than treating the drawing call as if it resets all the graphics state.
 
 ## Revision prompts
 
-- Derive the x and y coordinates for centring a rectangle.
-- State how the Java 2D coordinate system differs from a Cartesian graph.
-- Explain why hard-coded positions are fragile in a resizable window.
+- How is the screen coordinate system oriented?
+- Derive the top-left point for centering a rectangle.
+- Why should a resizable drawing use the current canvas width and height?
+- How do outline and fill operations differ?
