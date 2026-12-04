@@ -16,4 +16,4 @@ From the repository root:
 - Choosing a size and calculating its bounds
 - Separating drawing logic from the application entry point
 
-See the linked source folder for the implementation.
+Source code: [java-projects/square](../../java-projects/square/).
